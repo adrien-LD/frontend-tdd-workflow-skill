@@ -19,13 +19,13 @@
 将本仓库推送到 GitHub 后，其他人可以直接通过 `npx skills` 一键安装：
 
 ```bash
-npx skills add <your-github-username>/<your-repo-name>
+npx skills add adrien-LD/frontend-tdd-workflow-skill
 ```
 
 也可以指定只安装当前 skill：
 
 ```bash
-npx skills add <your-github-username>/<your-repo-name> --skill frontend-tdd-workflow
+npx skills add adrien-LD/frontend-tdd-workflow-skill --skill frontend-tdd-workflow
 ```
 
 本地测试安装：
